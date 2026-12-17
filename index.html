@@ -11,7 +11,10 @@
 </head>
 <body>
   <header>
-    <a href="index.html">CartoDrone</a>
+    <div class="ls" id="ls">
+      <img src="images/logo_fond_transparent.png" alt="logo du site">
+      <a href="index.html">CartoDrone</a>
+    </div>
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="index.html" aria-current="page">Accueil</a></li>
@@ -22,11 +25,11 @@
         <li><a href="pages/a-propos.html">À propos</a></li>
         <li><a href="pages/contact.html">Contact</a></li>
       </ul>
+      <a id="flèche" href="#engagement">&darr;</a>
     </nav>
   </header>
 
   <main>
-    <h1>CartoDrone</h1>
 
     <!-- TODO :
       Présentez le projet et son intérêt : à quoi sert ce site, pour qui
@@ -34,10 +37,124 @@
       Donnez un accès direct aux trois catégories (cartographie, fosse,
       analyses du sol) et à l'outil de recommandation.
     -->
+    <section class="engagement" id="engagement">
+      <h1>ENGAGEZ AUPRES DES AGRICULTEURS</h1>
+      <img src="images/logo_fond_transparent.png" alt="logo du site">
+      <p>CARTO DRONE</p>
+    </section>
+
+    <section id="carto" class="carto">
+      <div class="texte">
+        <h2>REALISER UNE CARTOGRAPHIE PAR DRONE</h2>
+        <h3>Cartographier par drone</h3>
+        <p>
+          Nous croyons que la connaissance précise du terrain est la première
+          étape d'une agriculture plus efficace et plus durable.
+        </p>
+        <p>
+          Pour cela, chaque parcelle est survolée par drone selon un plan de vol
+          adapté, puis les images sont assemblées en cartes détaillées,
+          permettant à l'agriculteur d'identifier les zones à surveiller
+          et d'optimiser ses décisions.
+        </p>
+        <a href="pages/cartographie.html">Y ALLER</a>
+      </div>
+      <div class="image">
+        <img src="images/multispectral-agriculture.DxSJlpAY_Z1u1mKq.jpg" alt="parcelles cartographiées par drone">
+      </div>
+    </section>
+
+    <section id="fosse" class="fosse">
+      <div class="image">
+        <img src="images/images.jpg" alt="profil de sol dans une fosse">
+      </div>
+      <div class="texte">
+        <h2>Réaliser une fosse pédologique</h2>
+        <h3>Creuser la fosse pédologique</h3>
+        <p>
+          Nous croyons que la connaissance du sol est le point de départ
+          d'une agriculture plus rentable et respectueuse de la planète.
+        </p>
+        <p>
+          Pour cela, une fosse est creusée dans la parcelle afin d'observer
+          le profil du sol, couche par couche : texture, structure,
+          profondeur des racines et traces d'humidité.
+        </p>
+        <a href="pages/fosse.html">Y ALLER</a>
+      </div>
+    </section>
+
+    <section id="analyses" class="analyses">
+      <div class="texte">
+        <h2>Analyser les résultats d'une fosse</h2>
+        <h3>Analyse des résultats</h3>
+        <p>
+          Nous croyons que bien interpréter le sol est la clé d'une agriculture
+          plus rentable et respectueuse de la planète.
+        </p>
+        <p>
+          Pour cela, les observations de la fosse (horizons, texture, structure,
+          profondeur utile, drainage) sont comparées aux exigences de chaque
+          culture, afin de donner des conseils sur-mesure à l'agriculteur.
+        </p>
+        <a href="pages/analyses.html">Y ALLER</a>
+      </div>
+      <div class="image">
+        <img src="images/images (1).jpg" alt="Les horizons du sol">
+      </div>
+    </section>
+
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <div class="haut" id="haut">
+        <p>CARTO DRONE</p>
+
+      <div class="chiffre">
+        <div>
+          <h3>01</h3>
+          <h3>ANS D'EXPERIENCE</h3>
+        </div>
+        <div>
+          <h3>600</h3>
+          <h3>CLIENTS</h3>
+        </div>
+        <div>
+          <h3>50</h3>
+          <h3>TECHNICIENS INDEPENDANTS</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="barre" id="barre"></div>
+
+    <div class="basbarre" id="basbarre">
+        <div class="logo">
+          <img src="images/logo_fond_transparent.png" alt="logo du site">
+          <p>CARTODRONE</p>
+        </div>
+        <div class="bas" id="bas">
+          <div class="sponsoring">
+            <h3>SPONSORING</h3>
+            <div class="liste1">
+              <img src="images/OIP (1).webp" alt="sponsor 1">
+              <img src="images/OIP (2).webp" alt="sponsor 2">
+              <img src="images/ocp-africa-logo-png_seeklogo-380193.png" alt="sponsor 3">
+            </div>
+          </div>
+
+          <div class="navigation">
+            <h3>NAVIGATIONS</h3>
+            <div class="liste2">
+              <img src="images/OIP (4).webp" alt="réseau 1">
+              <img src="images/OIP (5).webp" alt="réseau 2">
+              <img src="images/OIP (6).webp" alt="réseau 3">
+              <img src="images/OIP (3).webp" alt="réseau 4">
+            </div>
+          </div>
+        </div>
+        <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+      </div>
   </footer>
 </body>
 </html>
