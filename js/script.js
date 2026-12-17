@@ -21,7 +21,67 @@
 // ===== MENU =====
 
 
+
+const analyse = document.querySelector(".analyse");
+if(analyse){
+    let compteur = 0;
+    analyse.querySelectorAll("li").forEach(function(ligne){
+        const mots = ligne.textContent.trim().split(/\s+/); 
+        ligne.textContent = "";   
+        mots.forEach(function(mot, index){
+            const span = document.createElement("span");
+            span.className = "mot";
+            span.textContent = mot;
+            span.style.setProperty("--i", compteur);  
+            ligne.append(span);
+            if (index < mots.length - 1) {
+                ligne.append(" ");
+            }
+            compteur++;
+        });
+    });
+    const observateur = new IntersectionObserver(function (entrees) {
+    entrees.forEach(function (entree) {
+    if (entree.isIntersecting) {
+        analyse.classList.add("visible");
+        observateur.unobserve(analyse);
+    }
+    });
+    },{threshold:0.3});
+    observateur.observe(analyse);
+}
+
+
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 
 
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====
+
+
+
+const formulaire = document.querySelector("form");
+const message = document.getElementById("message_confirmation");
+const champs = formulaire.querySelectorAll("input , select");
+
+formulaire.addEventListener("submit", function(evenement){
+    evenement.preventDefault();
+
+    let tout_rempli = true;
+    champs.forEach(function(champ){
+        if(champ.value.trim() == ""){
+            tout_rempli = false;
+        }
+    });
+
+    if (tout_rempli == false){
+        message.textContent = "LE FORMULAIRE EST INCOMPLET, merci de bien vouloir remplir tous les champs."
+        message.className = "erreur";
+    }
+    else{
+        message.textContent = "NOUS AVONS BIEN RECEPRIONNER VOTRE DEMANDE, nous vous répondrons très vite."
+        message.className = "succes";
+        formulaire.reset();
+    }
+});
+
+
