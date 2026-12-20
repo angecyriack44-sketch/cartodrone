@@ -10,23 +10,26 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
+<header>
+    <div class="ls" id="ls">
+      <img src="../images/logo_fond_transparent.png" alt="logo du site">
+      <a href="index.html">CartoDrone</a>
+    </div>
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="pages/cartographie.html">Cartographie</a></li>
+        <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+        <li><a href="pages/analyses.html">Analyses du sol</a></li>
+        <li><a href="pages/recommandation.html">Recommandation</a></li>
+        <li><a href="pages/a-propos.html">À propos</a></li>
+        <li><a href="pages/contact.html" aria-current="page">Contact</a></li>
       </ul>
+      <a id="flèche" href="#engagement">&darr;</a>
     </nav>
   </header>
 
   <main>
-    <h1>Contact</h1>
 
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
@@ -34,10 +37,100 @@
       culture concernée…). Chaque champ a son <label>. La validation et les
       messages sont gérés en JavaScript (section FORMULAIRE DE CONTACT de js/script.js).
     -->
+
+    <section class="bandeau" id="bandeau">
+     <h1>NOUS CONTACTER</h1>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="formulaire">
+        <h2>Nous contacter</h2>
+
+        <form>
+          <div class="champ">
+            <label for="prefixe">Préfixe</label>
+            <select id="prefixe" name="prefixe">
+              <option value="">Choisir</option>
+              <option>Mr</option>
+              <option>Mme</option>
+              <option>Mlle</option>
+              <option>Doc</option>
+              <option>Prof</option>
+              <option>Rev</option>
+            </select>
+          </div>
+
+          <div class="champ">
+            <label for="nom">Nom / Prénom</label>
+            <input type="text" id="nom" name="nom_prenom">
+          </div>
+
+          <div class="champ">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email">
+          </div>
+
+          <div class="champ">
+            <label for="confirmation">Confirmation de l'e-mail</label>
+            <input type="email" id="confirmation" name="confirmation_email">
+          </div>
+
+          <div class="champ">
+            <label for="observation">Observation</label>
+            <textarea id="observation" name="observation"></textarea>
+          </div>
+
+          <button type="submit" class="bouton_envoyer">ENVOYER</button>
+        </form>
+        <p id="message_confirmation" class="message_confirmation"></p>
+      </div>
+
+      <div class="rencontre">
+       <h2>Nous rencontrer</h2>
+       <div class="carte">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.9596788407835!2d-5.228726825243314!3d6.89542649310369!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfb8910067ef8f53%3A0x4125a3e31f76a0b7!2sDigital%20Farming%20School%20-%20DFS-!5e0!3m2!1sfr!2sci!4v1797380610193!5m2!1sfr!2sci"
+               width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Carte de l'emplacement de CartoDrone" loading="lazy"></iframe>
+       </div>
+       
+      <div class="adresse">
+        <p>VQ76+VHV Technopole INPHB, Digital Farming School, Yamoussoukro</p>
+        <p>08H00-17H00</p>
+        <p>+225 0713272996-angecyriack103@gmail.com</p>
+      </div>
+     </div>
+
+    </section>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+
+    <div class="basbarre" id="basbarre">
+        <div class="logo">
+          <img src="../images/logo_fond_transparent.png" alt="logo du site">
+          <p>CARTODRONE</p>
+        </div>
+        <div class="bas" id="bas">
+          <div class="sponsoring">
+            <h3>SPONSORING</h3>
+            <div class="liste1">
+              <img src="../images/OIP (1).webp" alt="sponsor 1">
+              <img src="../images/OIP (2).webp" alt="sponsor 2">
+              <img src="../images/ocp-africa-logo-png_seeklogo-380193.png" alt="sponsor 3">
+            </div>
+          </div>
+
+          <div class="navigation">
+            <h3>NAVIGATIONS</h3>
+            <div class="liste2">
+              <img src="../images/OIP (4).webp" alt="réseau 1">
+              <img src="../images/OIP (5).webp" alt="réseau 2">
+              <img src="../images/OIP (6).webp" alt="réseau 3">
+              <img src="../images/OIP (3).webp" alt="réseau 4">
+            </div>
+          </div>
+        </div>
+        <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+      </div>
   </footer>
 </body>
 </html>
