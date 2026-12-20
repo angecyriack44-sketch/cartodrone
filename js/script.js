@@ -52,6 +52,38 @@ if(analyse){
 }
 
 
+
+const boutonPhotos = document.querySelector("#photos");
+if(boutonPhotos){
+    const images = boutonPhotos.querySelectorAll("img");
+    let numero = 0;
+    images[numero].classList.add("active");
+    boutonPhotos.addEventListener("click", function(){
+        images[numero].classList.remove("active");
+        numero = (numero+1) %images.length;
+        images[numero].classList.add("active");
+    });
+}
+
+for(let i=1; i<=4; i++){
+    const question = document.querySelector("#quest" +i);
+    const answers = document.querySelector(".reponse" +i); 
+    if(question && reponse){
+        question.setAttribute("aria-expanded", "false");
+
+        question.addEventListener("click", function(){
+            const ouvert = reponse.classList.toggle("visible");
+             question.setAttribute("aria-expanded", ouvert);
+        });
+    }
+}
+
+
+
+
+
+
+
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 
 
