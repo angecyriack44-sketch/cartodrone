@@ -1029,18 +1029,23 @@ footer{
   cursor:pointer;
 }
 
-.photos img{
-  position:absolute;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  transform:scale(1.5);
-  transition: opacity 0.8s ease, transform 0.8s ease;
+
+.photos img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.5);
+  transition: opacity 0.8s ease,
+              transform 0.8s ease;
 }
 
-.photos img.active{
-   opacity: 1;
-  transform: none;
+.photos img.active {
+    opacity: 1;
+    transform: scale(1);
 }
 
 

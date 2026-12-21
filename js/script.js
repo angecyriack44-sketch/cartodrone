@@ -22,7 +22,7 @@
 
 
 
-const analyse = document.querySelector(".analyse");
+/*const analyse = document.querySelector(".analyse");
 if(analyse){
     let compteur = 0;
     analyse.querySelectorAll("li").forEach(function(ligne){
@@ -50,33 +50,33 @@ if(analyse){
     },{threshold:0.3});
     observateur.observe(analyse);
 }
+*/
 
-
-
-const boutonPhotos = document.querySelector("#photos");
-if(boutonPhotos){
-    const images = boutonPhotos.querySelectorAll("img");
-    let numero = 0;
-    images[numero].classList.add("active");
-    boutonPhotos.addEventListener("click", function(){
-        images[numero].classList.remove("active");
-        numero = (numero+1) %images.length;
+    const boutonPhotos = document.querySelector("#photos");
+    if(boutonPhotos){
+        const images = boutonPhotos.querySelectorAll("img");
+        let numero = 0;
         images[numero].classList.add("active");
-    });
-}
-
-for(let i=1; i<=4; i++){
-    const question = document.querySelector("#quest" +i);
-    const answers = document.querySelector(".reponse" +i); 
-    if(question && reponse){
-        question.setAttribute("aria-expanded", "false");
-
-        question.addEventListener("click", function(){
-            const ouvert = reponse.classList.toggle("visible");
-             question.setAttribute("aria-expanded", ouvert);
+        boutonPhotos.addEventListener("click", function(){
+            images[numero].classList.remove("active");
+            numero = (numero+1) %images.length;
+            images[numero].classList.add("active");
         });
     }
-}
+
+    for(let i=1; i<=4; i++){
+        const question = document.querySelector("#quest" +i);
+        const answers = document.querySelector(".reponse" +i); 
+        if(question && answers){
+            question.setAttribute("aria-expanded", "false");
+
+            question.addEventListener("click", function(){
+                const ouvert = answers.classList.toggle("visible");
+                question.setAttribute("aria-expanded", ouvert);
+            });
+        }
+    }
+
 
 
 
@@ -91,7 +91,7 @@ for(let i=1; i<=4; i++){
 
 
 
-const formulaire = document.querySelector("form");
+/*const formulaire = document.querySelector("form");
 const message = document.getElementById("message_confirmation");
 const champs = formulaire.querySelectorAll("input , select");
 
@@ -114,6 +114,6 @@ formulaire.addEventListener("submit", function(evenement){
         message.className = "succes";
         formulaire.reset();
     }
-});
+});*/
 
 
